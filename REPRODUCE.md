@@ -39,8 +39,7 @@ attributed by date alone and no commit is by the publisher.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-Hand decisions: the declared normalisation; the choice of act; leaving out the act on landskapsandelar (temporary
-amendments).
+Hand decisions: the declared normalisation; the choice of act; leaving out the act on landskapsandelar (temporary amendments).
 
 ## Verification record
 

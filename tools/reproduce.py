@@ -195,8 +195,7 @@ attributed by date alone and no commit is by the publisher.
 
 ## Decisions by hand and AI
 
-No model wrote legal text or ran at build time. The code was written with Claude (Claude Agent SDK; models claude-sonnet
-and claude-opus-5-5) and is plain Python. Hand decisions: the declared normalisation; the choice of act; leaving out the
+No model wrote legal text or ran at build time. The code was written with an AI model and is plain Python. Hand decisions: the declared normalisation; the choice of act; leaving out the
 act on landskapsandelar (temporary amendments).
 
 ## Verification record
