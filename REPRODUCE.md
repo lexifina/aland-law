@@ -14,7 +14,6 @@ Data retrieved 2026-10-28. Everything below is deterministic: the same data give
    - `https://www.regeringen.ax/sites/default/files/attachments/law/afs2021_nr104.pdf`
    - `https://www.regeringen.ax/sites/default/files/attachments/law/afs2022_nr56.pdf`
    - `https://www.regeringen.ax/sites/default/files/attachments/law/afs2023_Nr29.pdf`
-   - Lagtinget.ax (preparatory works, not fetched) asks for 10 s.
 2. The builder replays the acts (`parse.py`), compares the result with Ålex (the gate), then commits.
 3. `python -X utf8 tools/check_repo.py`, `python -X utf8 tools/test_repo.py`, and `python -X utf8 tools/build.py --offline --verify-rebuild --repo <dir>` (a second build in a temporary folder must give the same `main` hash).
 
